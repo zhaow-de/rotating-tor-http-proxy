@@ -127,11 +127,11 @@ Remarkably:
 
 <!--- Do not manually modify anything below this line! --->
 <!--- BOM-starts --->
-- alpine-3.24.4
+- alpine-3.25.0
 - bash-5.3.9
 - curl-8.23.0
 - haproxy-3.4.9
-- privoxy-4.0.0
-- sed-4.9
+- privoxy-4.2.0
+- sed-4.10
 - tor-0.4.9.18
 <!--- BOM-ends. Document ends here too --->
