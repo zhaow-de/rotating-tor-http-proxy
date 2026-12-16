@@ -127,9 +127,9 @@ Remarkably:
 
 <!--- Do not manually modify anything below this line! --->
 <!--- BOM-starts --->
-- alpine-3.25.0
+- alpine-3.25.1
 - bash-5.3.9
-- curl-8.23.0
+- curl-8.24.0
 - haproxy-3.4.9
 - privoxy-4.2.0
 - sed-4.10
