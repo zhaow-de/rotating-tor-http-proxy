@@ -130,7 +130,7 @@ Remarkably:
 - alpine-3.25.1
 - bash-5.3.9
 - curl-8.24.0
-- haproxy-3.4.9
+- haproxy-3.4.10
 - privoxy-4.2.0
 - sed-4.10
 - tor-0.4.9.18
